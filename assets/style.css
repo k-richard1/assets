@@ -1,0 +1,223 @@
+body {
+  font-family: 'Heebo', sans-serif;
+  margin: 0;
+  background: #f7f9fc;
+  color: #21243D;
+}
+
+/* --- NAV --- */
+header {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+.links a {
+  text-decoration: none;
+  margin-left: 20px;
+  color: #21243D;
+  font-weight: 500;
+}
+.links a.active {
+  color: #FF6464;
+}
+
+/* --- HERO --- */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 20px;
+}
+.hero-text {
+  max-width: 60%;
+}
+.hero-img {
+  width: 200px;
+  border-radius: 50%;
+}
+.btn {
+  display: inline-block;
+  background: #FF6464;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* --- POSTS --- */
+.recent {
+  background: #EDF7FA;
+  padding: 40px 0;
+}
+.recent-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.posts article {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* --- FEATURED WORKS --- */
+.featured .work {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+.work img {
+  width: 120px;
+  border-radius: 6px;
+}
+.badge {
+  background: #142850;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.blog {
+  text-align: center; /* a cikkek doboza középre kerül */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.blog article {
+  background: none;
+  padding: 0;
+  border-radius: 0;
+  margin-bottom: 20px;
+  width: 100%;
+  max-width: 600px;    /* cikk szélessége */
+  text-align: left;     /* a tartalom balra igazítva */
+  box-shadow: none;
+}
+/* Blog cikkek */
+
+.blog article h3 {
+  font-size: 1.8rem;        /* nagyobb cím */
+  font-weight: 600;
+  margin-bottom: 8px;
+  line-height: 1.4;         /* címsor sorköze */
+}
+
+.blog article .meta {
+  font-size: 0.9rem;        /* meta adatok kisebbek, de olvashatóak */
+  color: #666;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.blog article p {
+  font-size: 1rem;           /* normál szöveg */
+  line-height: 1.8;          /* nagyobb sorköz, mint egy Google találatnál */
+}
+
+
+
+/* --- CONTACT --- */
+/* Contact szekció */
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* teljes középre igazítás */
+  text-align: center;       /* cím középre */
+  padding: 40px 20px;
+}
+
+.contact h1 {
+  font-size: 2rem;          /* nagyobb főcím */
+  margin-bottom: 30px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 500px;         /* form ne legyen túl széles */
+}
+
+.contact label {
+  font-size: 1.1rem;        /* egy kicsit nagyobb betű a mezők felett */
+  margin-bottom: 8px;
+  align-self: flex-start;   /* balra igazítja a labelt a mezők fölött */
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.contact button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  background-color: rgba(255, 100, 100, 1);
+  color: white;
+}
+
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text {
+    max-width: 100%;
+  }
+  .featured .work {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.works-footer {
+  display: flex;
+  flex-direction: column;  /* logók felül, copyright alul */
+  align-items: center;     /* középre igazítás */
+  margin-top: 60px;
+  padding: 40px 20px;
+}
+
+.works-footer .logos {
+  display: flex;
+  gap: 20px;               /* távolság a logók között */
+  margin-bottom: 20px;     /* tér a copyright fölött */
+}
+
+.works-footer .logos img {
+  height: 40px;            /* logó mérete */
+  object-fit: contain;
+}
+
+.works-footer p {
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+}
+
